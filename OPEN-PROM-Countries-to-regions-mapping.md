@@ -54,4 +54,4 @@ Here is the proposed mapping of world countries to OPEN-PROM regions:
 52.	Rest of Latin America RLA
 53.	Rest of Africa RAF
 54.	Rest of Asia RAS
-55.	Rest of world? RWO
+55.	Rest of world RWO
