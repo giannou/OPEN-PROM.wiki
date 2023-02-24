@@ -1,4 +1,6 @@
-Here is the proposed mapping of world countries to OPEN-PROM regions:
+Here is the proposed classification of world countries to OPEN-PROM regions:
+
+(Custom region codes are highlighted - countries without an ISO code will be used with their official 3 digit ISO Code)
 
 1.	Austria
 2.	Belgium
@@ -32,7 +34,7 @@ Here is the proposed mapping of world countries to OPEN-PROM regions:
 30.	Japan
 31.	Canada
 32.	Brazil
-33.	China CHA
+33.	China `**CHA**`
 34.	India
 35.	South Korea
 36.	Indonesia
@@ -40,18 +42,18 @@ Here is the proposed mapping of world countries to OPEN-PROM regions:
 38.	Argentina
 39.	Turkey
 40.	Saudi Arabia
-41.	Oceania OCE
+41.	Oceania `**OCE**`
 42.	Russian federation
-43.	Rest of energy producing countries /ALGERIA, AZERBAIJAN , IRAN, ISLAMIC REPUBLIC OF, IRAQ  , JORDAN, KUWAIT,  LEBANON,  LIBYAN ARAB JAMAHIRIYA, NIGERIA, QATAR, SYRIAN ARAB REPUBLIC , UNITED ARAB EMIRATES,  VENEZUELA, WESTERN SAHARA, YEMEN/ REP                       
+43.	Rest of energy producing countries /ALGERIA, AZERBAIJAN , IRAN, ISLAMIC REPUBLIC OF, IRAQ  , JORDAN, KUWAIT,  LEBANON,  LIBYAN ARAB JAMAHIRIYA, NIGERIA, QATAR, SYRIAN ARAB REPUBLIC , UNITED ARAB EMIRATES,  VENEZUELA, WESTERN SAHARA, YEMEN/ `**REP**`                       
 44.	South Africa
-45.	Rest of Europe 1 /NORWAY, SWITZERLAND, ICELAND, LIECHTENSTEIN/ NSI
-46.	Rest of Europe 2 /ALBANIA, ANDORRA, GREENLAND, VATICAN, SAN MARINO, SVALBARD AND JAN MAYEN, BELARUS, BOSNIA AND HERZEGOVINA , ICELAND, LIECHTENSTEIN,  MACEDONIA, THE FORMER YUGOSLAV REPUBLIC OF, MOLDOVA, REPUBLIC OF MONACO ,  MONTENEGRO, NORWAY,  SERBIA, SWITZERLAND, UKRAINE/ REU        
+45.	Rest of Europe 1 /NORWAY, SWITZERLAND, ICELAND, LIECHTENSTEIN/ `**NSI**`
+46.	Rest of Europe 2 /ALBANIA, ANDORRA, GREENLAND, VATICAN, SAN MARINO, SVALBARD AND JAN MAYEN, BELARUS, BOSNIA AND HERZEGOVINA , ICELAND, LIECHTENSTEIN,  MACEDONIA, THE FORMER YUGOSLAV REPUBLIC OF, MOLDOVA, REPUBLIC OF MONACO ,  MONTENEGRO, NORWAY,  SERBIA, SWITZERLAND, UKRAINE/ `**REU**`        
 47.	Egypt
 48.	Morocco
 49.	Tunisia
 50.	Algeria
 51.	Israel
-52.	Rest of Latin America RLA
-53.	Rest of Africa RAF
-54.	Rest of Asia RAS
-55.	Rest of world RWO
+52.	Rest of Latin America `**RLA**`
+53.	Rest of Africa `**RAF**`
+54.	Rest of Asia `**RAS**`
+55.	Rest of world `**RWO**`
