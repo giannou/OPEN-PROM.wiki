@@ -34,7 +34,7 @@ Here is the proposed classification of world countries to OPEN-PROM native regio
 30.	Japan
 31.	Canada
 32.	Brazil
-33.	China `**CHA**`
+33.	China, Macao, Hong Kong, Taiwan `**CHA**`
 34.	India
 35.	South Korea
 36.	Indonesia
