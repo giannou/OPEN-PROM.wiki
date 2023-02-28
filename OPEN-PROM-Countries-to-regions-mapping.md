@@ -1,6 +1,6 @@
-Here is the proposed classification of world countries to OPEN-PROM regions:
+Here is the proposed classification of world countries to OPEN-PROM native regions:
 
-(Custom region codes are highlighted - countries without an ISO code will be used with their official 3 digit ISO Code)
+(Custom native region codes are highlighted - for the rest of the countries their official 3-digit ISO Code will be used)
 
 1.	Austria
 2.	Belgium
