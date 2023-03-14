@@ -1,7 +1,7 @@
 Here is the proposed classification of world countries to OPEN-PROM native regions:
 
-(Custom native region codes are highlighted - for the rest of the countries their official 3-digit ISO Code will be used)
-Machine readable mapping is found [here](https://github.com/giannou/OPEN-PROM/blob/d93dfdd76f80f523b6826093945b9429b5b70f7d/country_mapping.csv)
+(Custom native region codes are highlighted - for the rest of the countries their official 3-digit ISO Code will be used).
+Machine-readable mapping is found [here](https://github.com/giannou/OPEN-PROM/blob/d93dfdd76f80f523b6826093945b9429b5b70f7d/country_mapping.csv)
 
 1.	Austria
 2.	Belgium
